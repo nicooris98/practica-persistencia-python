@@ -3,3 +3,5 @@ alumno.txt
 node_modules/
 
 .env
+
+productos.json
